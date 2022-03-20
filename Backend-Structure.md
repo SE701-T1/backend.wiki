@@ -10,22 +10,22 @@ The backend codebase is a Spring Boot project, with most code split between the 
 The config folder contains files that handle web security, authentication and authorization of the user. This includes the generation of tokens, secret keys, interceptors and configuration. 
 
 ### Controllers
-The controllers folder contains files that are used to consume Services and define endpoints and methods for the frontend to use. The communication sub-category folder contains files that help with defining communication related endpoints such as getting all users of a chatroom and getting all messages sent to a user. The pairing sub-category folder contains files that help with defining pairing related endpoints such as getting possible buddies for a user. The timetable sub-category folder contains files that help with defining timetable related endpoints such as getting the courses of a user, getting all the users of a course, and getting the uploaded timetable file from the user. The users sub-category folder contains files that help with defining users related endpoints such as getting the user ID, getting the user by id, getting a user logging in with Google, and retrieving and deleting buddies from a user.
+The controllers folder contains files that are used to consume Services and define endpoints and methods for the frontend to use. There are four sub-category folders in the controllers folder, consisting of communication, pairing, timetable, and users, which all respectively contain files that help with defining endpoints that are related to their sub-category.
 
 ### Domain Objects
-Domain Objects represent entities in the application such as Users, Buddies, and Courses
+The domain folder contains files that are used for domain objects to represent entities in the application. There are three sub-category folders in the domain folder, consisting of communication, timetable, and users, which all respectively contain files that have domain objects to represent entities of the respective sub-category for the application. An example of these entities include user, buddy, and course. 
 
 ### DTOs
-Data Transfer Objects generally mirror data fields of a Domain Object and are used to transfer this data to the frontend
+The dtos folder contains files that are used for mirroring data fields of a domain object and using it to transfer the data to the frontend. There are four sub-category folders in the dtos folder, consisting of communication, pairing, timetable, and users, which all respectively contain files that are used for mirroring data fields of domain objects related to the sub-category.
 
 ### Interceptor
 The interceptor folder contains a file that handles the appropriate HTTP requests and responses for the user and to add the user to the request session.
 
 ### Repositories
-Repositories are generally consumed by Services and handle interactions with the database
+The repositories folder contains files that are consumed by Services and handle interactions with the database. There are three sub-category folders in the repositories folder, consisting of communication, timetable, and users, which all respectively contain files that are used to handle interactions with the database that are related to their sub-category.
 
 ### Services
-Services contain the main business logic of the application
+The services folder contains files that consist of the main business logic of the application. There are four sub-category folders in the services folder, consisting of communication, pairing, timetable, and users, which all respectively contain files that contain the sub-category related logic and methods of the application.
 
 ### Socket
 The socket folder contains files that are needed for messaging between users. This folder contains files that help with general chat event handling, creating, sending and reading a message from a user.
