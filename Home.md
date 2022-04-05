@@ -11,12 +11,6 @@
 
 Welcome to the backend wiki!
 
-Jiayang Li
-Made a brief introduction in demo
-did some reviewing
-Checked out some project code
-attended the meeting
-nothing else
 
 To avoid duplication, for now, all general team/project information can be found on the front end wiki [here](https://github.com/SE701-T1/frontend/wiki).
 
