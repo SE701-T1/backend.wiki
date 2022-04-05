@@ -43,3 +43,19 @@ Absent:
 * Test repo/server works
 * Have team meetings decide issues
 * Issues assigned to go off and be done 
+
+# 🗓️ Tuesday 29th March Backend meeting
+When: 12:00pm
+
+Present: Kimsong, Dave, Minxing, Adam, Jiayang, Ethan
+
+## 📃 Agenda
+
+* Discuss the project
+* Demonstrate and help with the project setup
+* Decide which backend issues to work on for the second assignment
+
+## 💻 Action Points
+
+* Create backend issues for existing listed future tasks
+* Assign to, and start development on backend issues
